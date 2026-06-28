@@ -1,0 +1,15 @@
+{
+  "name": "inventory-and-invoicing-manager",
+  "version": "1.0.0",
+  "description": "Inventory and Invoicing Manager for Small Businesses",
+  "scripts": {
+    "install-all": "npm.cmd install && cd backend && npm.cmd install && cd ../frontend && npm.cmd install",
+    "dev:backend": "cd backend && npm.cmd run dev",
+    "dev:frontend": "cd frontend && npm.cmd run dev",
+    "dev": "concurrently \"npm.cmd run dev:backend\" \"npm.cmd run dev:frontend\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
